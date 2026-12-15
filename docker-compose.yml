@@ -1,0 +1,14 @@
+# TrueNAS: Apps -> Discover Apps -> ⋮ -> Install via YAML, paste this.
+services:
+  masternote:
+    image: ghcr.io/indrial1/masternote:latest
+    container_name: masternote
+    restart: unless-stopped
+    ports:
+      - "8095:8080"            # open http://<nas-ip>:8095
+    environment:
+      ALLOW_REGISTRATION: "true"   # set to "false" once you and your friends have accounts
+      INVITE_CODE: "change-me"     # people need this code to create an account ("" = no code)
+      TZ: Asia/Taipei
+    volumes:
+      - /mnt/tank/apps/masternote:/data   # change "tank" to your pool; folder must exist

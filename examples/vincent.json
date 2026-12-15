@@ -1,0 +1,225 @@
+{
+  "format": "masternote-1",
+  "settings": {
+    "program": "M.Sc. Policy and Theory (LUH)",
+    "total_credits": 120,
+    "truncate": true,
+    "target": null
+  },
+  "areas": [
+    {
+      "name": "Economics / Policy & Theory",
+      "required_credits": 50,
+      "courses": [
+        {
+          "name": "Foundations of Economic Policies",
+          "semester": "2",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.7,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "World Trade",
+          "semester": "2",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.7,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Energy Economics",
+          "semester": "3",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 3.3,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Empirical Methods for Policy Evaluation in Public Economics",
+          "semester": "4",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.0,
+          "exam": "4 Tests (25%) + Replication",
+          "note": ""
+        },
+        {
+          "name": "Microeconomics",
+          "semester": "5",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 1.7,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Incentives to Innovate",
+          "semester": "6",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 3.3,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Taiwan: Environmental Economics",
+          "semester": "7",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "einzeln anerkannt (Environmental Economics)"
+        },
+        {
+          "name": "Taiwan: Applied Microeconometrics with R",
+          "semester": "7",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "einzeln anerkannt (Quantitative Empirical Economics)"
+        },
+        {
+          "name": "Taiwan: Incentives, Strategies and Public Policies",
+          "semester": "8",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "einzeln anerkannt (Innovation Policy)"
+        },
+        {
+          "name": "Taiwan: Investment Analysis",
+          "semester": "8",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "Anerkennung noch offen"
+        }
+      ]
+    },
+    {
+      "name": "Minor Health Economics",
+      "required_credits": 20,
+      "courses": [
+        {
+          "name": "BWL im Gesundheitswesen",
+          "semester": "3",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.7,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Data Analytics",
+          "semester": "4",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.3,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Personnel Economics",
+          "semester": "4",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.7,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Ethics in Health Economics",
+          "semester": "6",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 1.7,
+          "exam": "Klausur",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Wahlbereich",
+      "required_credits": 20,
+      "courses": [
+        {
+          "name": "Mobile Business",
+          "semester": "2",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 3.0,
+          "exam": "Klausur",
+          "note": ""
+        },
+        {
+          "name": "Non-Profit-Marketing",
+          "semester": "2",
+          "credits": 5,
+          "status": "done",
+          "graded": true,
+          "grade": 2.0,
+          "exam": "Präsentation",
+          "note": ""
+        },
+        {
+          "name": "Taiwan: Circular Economy",
+          "semester": "7",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "pauschal anerkannt"
+        },
+        {
+          "name": "Taiwan: Corporate Sustainability, ESG and Social Responsibility",
+          "semester": "7",
+          "credits": 5,
+          "status": "planned",
+          "graded": false,
+          "grade": null,
+          "exam": "",
+          "note": "pauschal anerkannt"
+        }
+      ]
+    },
+    {
+      "name": "Masterarbeit",
+      "required_credits": 30,
+      "courses": [
+        {
+          "name": "Masterarbeit",
+          "semester": "8",
+          "credits": 30,
+          "status": "planned",
+          "graded": true,
+          "grade": null,
+          "exam": "",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
